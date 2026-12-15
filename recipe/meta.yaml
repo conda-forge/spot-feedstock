@@ -1,4 +1,4 @@
-{% set version = "2.17.1" %}
+{% set version = "2.17.2" %}
 
 package:
   name: spot
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://www.lre.epita.fr/dload/spot/spot-{{ version }}.tar.gz
-  sha256: d85c5938070beae1d66bea096e6299e30a8230a53bfed0dcca36b3c479f17751
+  sha256: 56daf3f719202de1fdfe36404657ea51f5c5b535996e7f0c047682ab1849a123
 
 build:
   number: 0
